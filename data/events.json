@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T10:13:26Z",
+  "updated": "2026-12-05T10:12:56Z",
   "cta_url": "https://melaniehalley.com/membership",
   "events": [
     {
@@ -25,6 +25,69 @@
         "repars": "Un bilan qui fait du bien et une vision 2027 qui part de toi."
       },
       "statut": "à valider"
+    },
+    {
+      "id": "_71j30db3cdi32b9l6op34b9kcop3ab9oclhj2b9k6ss38ohmcph34c9o7506gpb1e9q64pb1egn66q31eg",
+      "type": "clinique",
+      "title": "Clinique de contenu, brainstorm et Q&R",
+      "start": "2027-01-07T11:30:00-05:00",
+      "end": "2027-01-07T13:00:00-05:00"
+    },
+    {
+      "id": "_cdj64oho75gjibb5c8sj6b9k60om4bb269ijgbb46som4c1m6ti3coj66906gpb1e9q64pb1egn66q31eg",
+      "type": "coworking",
+      "title": "Co-working : viens créer ton contenu",
+      "start": "2027-01-12T13:00:00-05:00",
+      "end": "2027-01-12T15:00:00-05:00"
+    },
+    {
+      "id": "_6hi68dplcopm8bb3ckqj6b9k6goj0bb160sjcbb3cdh3co9g60oj2oj3c906gpb1e9q64pb1egn66q31eg",
+      "type": "cafe",
+      "title": "Café-jasette : les actus du web et des réseaux sociaux",
+      "start": "2027-01-20T12:00:00-05:00",
+      "end": "2027-01-20T13:00:00-05:00"
+    },
+    {
+      "id": "_68o6ao9g64r68bb1c9ij4b9kckpjebb1ccrmcbb36gr68c1nc8qmcoj37106gpb1e9q64pb1egn66q31eg",
+      "type": "clinique",
+      "title": "Clinique de contenu, brainstorm et Q&R",
+      "start": "2027-01-26T10:30:00-05:00",
+      "end": "2027-01-26T12:00:00-05:00"
+    },
+    {
+      "id": "_cpim4ohi60pmab9ocpijgb9kccoj0bb26op3ab9g60sjac9jc5j3edpocd06gpb1e9q64pb1egn66q31eg",
+      "type": "coworking",
+      "title": "Co-working : viens créer ton contenu",
+      "start": "2027-02-05T10:00:00-05:00",
+      "end": "2027-02-05T12:00:00-05:00"
+    },
+    {
+      "id": "_6kr36d9j74q38b9h61hj6b9k60o34b9o6kqmabb364r38dpm6gqjgp1lc506gpb1e9q64pb1egn66q31eg",
+      "type": "cafe",
+      "title": "Café-jasette : les actus du web et des réseaux sociaux",
+      "start": "2027-02-09T12:00:00-05:00",
+      "end": "2027-02-09T13:00:00-05:00"
+    },
+    {
+      "id": "_70p68dhl6thj4b9j6gojib9k6phj4b9p65h30b9occom8d336osj6d9p6t06gpb1e9q64pb1egn66q31eg",
+      "type": "clinique",
+      "title": "Clinique de contenu, brainstorm et Q&R",
+      "start": "2027-02-18T11:30:00-05:00",
+      "end": "2027-02-18T13:00:00-05:00"
+    },
+    {
+      "id": "_chhj8d34cgo66b9pccp6ab9kchh62b9o65i32b9ncgpm8o9m61gm4ohn6506gpb1e9q64pb1egn66q31eg",
+      "type": "coworking",
+      "title": "Co-working : viens créer ton contenu",
+      "start": "2027-02-26T10:00:00-05:00",
+      "end": "2027-02-26T12:00:00-05:00"
+    },
+    {
+      "id": "_6pgj4dpkcgrm4b9k64rj2b9kc5gm6bb264r3gbb2c8qm8cb4c5hjedr56106gpb1e9q64pb1egn66q31eg",
+      "type": "clinique",
+      "title": "Clinique de contenu, brainstorm et Q&R",
+      "start": "2027-03-09T11:30:00-05:00",
+      "end": "2027-03-09T13:00:00-05:00"
     }
   ]
 }
